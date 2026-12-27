@@ -7,7 +7,7 @@
 - Próximo passo: trocar no site o texto "Uso gratuito" por "3 primeiros meses grátis, depois assinatura mensal"
 - Prazo: 2026-12-30, conferência da campanha às 10h
 - Atualizado: 2026-12-27
-- Notas: campanha publicada no Meta, com destino para gestorturbo.sbs; nome escolhido em 2026-12-27: Turbo Tech Gestão, falta trocar nos anúncios
+- Notas: campanha publicada no Meta, com destino para gestorturbo.sbs; nome escolhido em 2026-12-27: Turbo Tech Gestão; ele decidiu manter os anúncios como estão, para testar
 
 ## Em andamento
 
