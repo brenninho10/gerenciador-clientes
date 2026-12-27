@@ -13,7 +13,7 @@
 
 ### Instagram e live do Gestor Turbo
 - Objetivo: crescer até o mínimo de 1.000 seguidores e abrir uma live chamando para o cadastro
-- Próximo passo: definir qual @ será usado e conectar o Instagram
+- Próximo passo: criar a conta nova do Gestor Turbo no Instagram e conectar
 - Prazo: sem prazo
 - Atualizado: 2026-12-27
 - Notas: ele quer um vídeo que se repete e fechar a live quando quiser; cada live dura até 4 horas
