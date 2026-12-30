@@ -4,9 +4,9 @@
 
 ### Turbo Tech Gestão (antes chamado Gestor Turbo)
 - Objetivo: conseguir cadastros no sistema, com 3 meses grátis e depois assinatura mensal
-- Próximo passo: trocar no site o texto "Uso gratuito" por "3 primeiros meses grátis, depois assinatura mensal"
-- Prazo: 2026-12-30, conferência da campanha às 10h
-- Atualizado: 2026-12-27
+- Próximo passo: liberar o limite de gasto da conta no Meta, porque os anúncios pararam; depois trocar no site o texto "Uso gratuito" por "3 primeiros meses grátis, depois assinatura mensal"
+- Prazo: sem prazo
+- Atualizado: 2026-12-30
 - Notas: campanha publicada no Meta, com destino para gestorturbo.sbs; nome escolhido em 2026-12-27: Turbo Tech Gestão; ele decidiu manter os anúncios como estão, para testar
 
 ## Em andamento
